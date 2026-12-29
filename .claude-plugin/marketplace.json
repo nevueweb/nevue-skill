@@ -1,0 +1,15 @@
+{
+  "name": "nevue",
+  "owner": { "name": "Nevue", "email": "support@nevue.io" },
+  "metadata": { "description": "The plugin of Nevue, web analytics without cookies." },
+  "plugins": [
+    {
+      "name": "nevue",
+      "source": "./",
+      "description": "Add Nevue to a site, count sign-ups and sales, and ask which post, ad or search brought them. Questions about your numbers need a Nevue account; the connection can only read.",
+      "category": "analytics",
+      "homepage": "https://nevue.io/docs/mcp",
+      "keywords": ["analytics", "web-analytics", "privacy", "conversions", "revenue"]
+    }
+  ]
+}
