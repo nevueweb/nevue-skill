@@ -12,6 +12,15 @@ npx skills add nevueweb/nevue-skill
 
 It works with Claude Code, Codex, Cursor and the other agents that the [skills](https://skills.sh) command knows. To do it by hand, copy the folder `skills/nevue-analytics` into the skills folder of your agent. For Claude Code that is `.claude/skills/` in your project.
 
+In Claude Code you can also install it as a plugin. That brings the skill and the connection to your numbers in one step:
+
+```
+/plugin marketplace add nevueweb/nevue-skill
+/plugin install nevue@nevue
+```
+
+Then type `/mcp`, choose **nevue** and sign in.
+
 ## Then ask
 
 - "Add Nevue to this site."
