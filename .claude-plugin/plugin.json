@@ -1,0 +1,13 @@
+{
+  "name": "nevue",
+  "version": "1.0.0",
+  "description": "Web analytics without cookies, from your coding agent: add Nevue to a site, count sign-ups and sales, and ask which post, ad or search brought them.",
+  "author": { "name": "Nevue", "url": "https://nevue.io" },
+  "homepage": "https://nevue.io/docs/mcp",
+  "repository": "https://github.com/nevueweb/nevue-skill",
+  "license": "MIT",
+  "keywords": ["analytics", "web-analytics", "privacy", "conversions", "revenue", "mcp"],
+  "mcpServers": {
+    "nevue": { "type": "http", "url": "https://api.nevue.io/api/v1/public/mcp" }
+  }
+}
